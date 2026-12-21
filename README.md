@@ -40,10 +40,9 @@ This project presents an interactive **Nykaa Business Insights Dashboard** devel
 ## 📷 Dashboard Screenshots
 
 ### Page 1 – Business Insights
-![Business Insights](Screenshots/Page-1-Business-Insights.png)
 
 ### Page 2 – Product & Revenue Analysis
-![Product Revenue Analysis](Screenshots/Page-2-Product-Revenue.png)
+
 
 ## 📁 Project Files
 - `Nykaa-Dashboard.pbix` – Power BI dashboard file.
